@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Audio Tasbeeh Counter",
+  "description": "An intelligent tasbeeh counter that listens for a user-recorded phrase and automatically increments the count with each recitation. It uses the Gemini API for real-time audio transcription.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
